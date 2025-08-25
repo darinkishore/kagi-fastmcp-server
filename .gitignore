@@ -1,6 +1,40 @@
+# Python
 .py[cod]
 __pycache__/
 .mypy_cache/
 .pytest_cache/
 .ruff_cache/
 .pdm-python
+.venv/
+*.pyc
+*.pyo
+
+# FastMCP Cookie Storage
+.kagi_mcp/
+tests/fixtures/cookies.json
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+.coverage
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.egg-info/
